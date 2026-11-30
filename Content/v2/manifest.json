@@ -1,0 +1,495 @@
+{
+  "version": 2,
+  "originalityDeclaration": "本目录全部韩文、中文模拟题、阅读文章与翻译篇章均为本项目原创编写，仅用于 CATTI 备考练习，不摘录或改写任何真实试题。",
+  "articles": {
+    "id": "articles",
+    "kind": "articles",
+    "path": "articles.json",
+    "sha256": "3eb750a81e79709f5f7904cf5ed18758f6ddfefd432a9889e4a41f41b1819ced",
+    "byteSize": 3308
+  },
+  "objectivePapers": [
+    {
+      "id": "v2-objective-full-01",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-01.json",
+      "sha256": "aa43599c28557fb1c7f6b6e6aebd3687fe1116f923458b39bbbac9556c1b3883",
+      "byteSize": 79716,
+      "number": 1
+    },
+    {
+      "id": "v2-objective-full-02",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-02.json",
+      "sha256": "c3c4454475e3108b6a58baf068970df277b410b17364c61c3a21fd296f428cd3",
+      "byteSize": 91142,
+      "number": 2
+    },
+    {
+      "id": "v2-objective-full-03",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-03.json",
+      "sha256": "5bae6f2bf00bac5396c39cdd252cfd30f1ba83c504359f3909c01dd46b427b8e",
+      "byteSize": 103496,
+      "number": 3
+    },
+    {
+      "id": "v2-objective-full-04",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-04.json",
+      "sha256": "7aca61147d17fd384824e44746e82bc588486e47974f6294e53d972e48a3aace",
+      "byteSize": 100260,
+      "number": 4
+    },
+    {
+      "id": "v2-objective-full-05",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-05.json",
+      "sha256": "9081891e7e1f8e6259092b1e8fa8259d5e4d84dbb07ee8e68a5609f161233330",
+      "byteSize": 91385,
+      "number": 5
+    },
+    {
+      "id": "v2-objective-full-06",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-06.json",
+      "sha256": "ec0d90183142da573eeb8009a68c3fb9486295d5928e063a03846871b0bf0c5a",
+      "byteSize": 101780,
+      "number": 6
+    },
+    {
+      "id": "v2-objective-full-07",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-07.json",
+      "sha256": "d28a22e4799132991b2e7d32c1e8c1f354cdead77077de1e49c05c7ac816d6b3",
+      "byteSize": 93507,
+      "number": 7
+    },
+    {
+      "id": "v2-objective-full-08",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-08.json",
+      "sha256": "901a1320809c37797d16b88e9ffa11cd723a75cd2235a8d83b07640910364601",
+      "byteSize": 103430,
+      "number": 8
+    },
+    {
+      "id": "v2-objective-full-09",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-09.json",
+      "sha256": "a6cfd6dbf63d6e818799a1c4ba7b093cf98c7a34ac79bcc0670f118ddeeb0087",
+      "byteSize": 100744,
+      "number": 9
+    },
+    {
+      "id": "v2-objective-full-10",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-10.json",
+      "sha256": "a5f59924b3713452f462daf357d400120a07a740b7ed2f96447761df3ad652fb",
+      "byteSize": 103541,
+      "number": 10
+    },
+    {
+      "id": "v2-objective-full-11",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-11.json",
+      "sha256": "a20b492d780c11e29dbd894e526130d99e77e82b60bd9bcd4bd6831696081156",
+      "byteSize": 105649,
+      "number": 11
+    },
+    {
+      "id": "v2-objective-full-12",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-12.json",
+      "sha256": "5761e1447e0c9c92fd5edf079a4d1219291dfb55dd96c54be4feb085b4a1b0a6",
+      "byteSize": 99467,
+      "number": 12
+    },
+    {
+      "id": "v2-objective-full-13",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-13.json",
+      "sha256": "ee682b41b9154611ae5eacd0c31a035a680a5b665a367beef949a1e730da3001",
+      "byteSize": 104452,
+      "number": 13
+    },
+    {
+      "id": "v2-objective-full-14",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-14.json",
+      "sha256": "7580eb1748f9e0f7c47e871f515ba92f2b8dc0c7683c5a5d08384e6b3f3b02b0",
+      "byteSize": 101182,
+      "number": 14
+    },
+    {
+      "id": "v2-objective-full-15",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-15.json",
+      "sha256": "80a61f0740c4cda5daccd9ec85b5e6e54d279f48e8e108ba58ae39b7394bd0c3",
+      "byteSize": 109560,
+      "number": 15
+    },
+    {
+      "id": "v2-objective-full-16",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-16.json",
+      "sha256": "70ad42f72b56c0e37cfdd6c3f59291aecf5193fe4a53d49130ecf640b00d3172",
+      "byteSize": 98871,
+      "number": 16
+    },
+    {
+      "id": "v2-objective-full-17",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-17.json",
+      "sha256": "64d1ba5b74a1c8714ad029865b27020f14af7f77754902ce5270170ab71207c2",
+      "byteSize": 104341,
+      "number": 17
+    },
+    {
+      "id": "v2-objective-full-18",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-18.json",
+      "sha256": "96a8031d4992d4faf333566ddd2a78ce4ec72137c499b70f7e0e27b9b85916f7",
+      "byteSize": 99612,
+      "number": 18
+    },
+    {
+      "id": "v2-objective-full-19",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-19.json",
+      "sha256": "e5400a19fd2c03b5929a7f9f159d78064dff4d16b1445e169d81e6af92ac5c69",
+      "byteSize": 99030,
+      "number": 19
+    },
+    {
+      "id": "v2-objective-full-20",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-20.json",
+      "sha256": "19f55482371734982ebaf1883902e3d9432211fa8c278e7f7be3bcecd613b5f2",
+      "byteSize": 102932,
+      "number": 20
+    },
+    {
+      "id": "v2-objective-full-21",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-21.json",
+      "sha256": "5fdaf1d0a95210b58505212a41cfb63441fdac0a8ea2101c76aee18cb3d3b1e0",
+      "byteSize": 97580,
+      "number": 21
+    },
+    {
+      "id": "v2-objective-full-22",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-22.json",
+      "sha256": "c5c0f253c29850bc5bd4853b742bf6f209f5fdf6c173eb8d8e0e62f000902f41",
+      "byteSize": 100419,
+      "number": 22
+    },
+    {
+      "id": "v2-objective-full-23",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-23.json",
+      "sha256": "78676ec48d466153d8224c682abe0a192dd4a704024f126f0e4146d3e321090a",
+      "byteSize": 99008,
+      "number": 23
+    },
+    {
+      "id": "v2-objective-full-24",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-24.json",
+      "sha256": "3683fe8be9174a59d6c0c780b0510e599addff2c56a4bab008c277bb67e46df3",
+      "byteSize": 101930,
+      "number": 24
+    },
+    {
+      "id": "v2-objective-full-25",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-25.json",
+      "sha256": "b17f0935452644621539f5d6f19047d7eda3c5b86a30d0aabdc4f48f54fb6f86",
+      "byteSize": 99552,
+      "number": 25
+    },
+    {
+      "id": "v2-objective-full-26",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-26.json",
+      "sha256": "d44e115003060d210e11817480cde655867caef6f9c8062d6202975453c82016",
+      "byteSize": 95626,
+      "number": 26
+    },
+    {
+      "id": "v2-objective-full-27",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-27.json",
+      "sha256": "007741371a330d34be9916d2af012aef907f6dba219d48b28ff8e9b4b9b97fd6",
+      "byteSize": 101579,
+      "number": 27
+    },
+    {
+      "id": "v2-objective-full-28",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-28.json",
+      "sha256": "7085ec08df96f52f6f8f4b1c1ad0b286e814d2c3375fadf46db28ce4d2e861d5",
+      "byteSize": 97760,
+      "number": 28
+    },
+    {
+      "id": "v2-objective-full-29",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-29.json",
+      "sha256": "67d81db5f179eb31c637c0c952fb945de858cbb3a9b32176ae9ec04aaa06eb5f",
+      "byteSize": 97675,
+      "number": 29
+    },
+    {
+      "id": "v2-objective-full-30",
+      "kind": "objectivePaper",
+      "path": "papers/comprehensive/paper-30.json",
+      "sha256": "8ba809a0a69874b2242bafcc068b838115a55060826568155ae3fc8b94b769d6",
+      "byteSize": 99489,
+      "number": 30
+    }
+  ],
+  "translationPapers": [
+    {
+      "id": "v2-translation-full-01",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-01.json",
+      "sha256": "88e341f6a896129bb05377de6401afdf037522a0cd025b20c5abf09c91cf58aa",
+      "byteSize": 6452,
+      "number": 1
+    },
+    {
+      "id": "v2-translation-full-02",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-02.json",
+      "sha256": "26ec3d54e47e38a12c44f0499467abea7b191e34ab1510fc75afd71aece72bd1",
+      "byteSize": 9917,
+      "number": 2
+    },
+    {
+      "id": "v2-translation-full-03",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-03.json",
+      "sha256": "c4b5c841b127f93cea39c0109009528eca4be91017b88c0d6ab014a0097933ad",
+      "byteSize": 13056,
+      "number": 3
+    },
+    {
+      "id": "v2-translation-full-04",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-04.json",
+      "sha256": "9599e5e98dc2fe4d8cb732af46618934681d77fcd585ec1363e0ee60a2262bf9",
+      "byteSize": 9410,
+      "number": 4
+    },
+    {
+      "id": "v2-translation-full-05",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-05.json",
+      "sha256": "22a21c4fb9099faf30a3f2200644e53f75e573f2ab4af7418bf946947dda36e8",
+      "byteSize": 10874,
+      "number": 5
+    },
+    {
+      "id": "v2-translation-full-06",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-06.json",
+      "sha256": "5581696aaf53733bf75d27aa50f563382c6ac4187f22b4882242125fd0ad6e03",
+      "byteSize": 12803,
+      "number": 6
+    },
+    {
+      "id": "v2-translation-full-07",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-07.json",
+      "sha256": "8b2549cdc9658af744cf156bbe4b5b99137f1336d91386af243a5e1d0feec60b",
+      "byteSize": 13533,
+      "number": 7
+    },
+    {
+      "id": "v2-translation-full-08",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-08.json",
+      "sha256": "6a322a6a0dab9612c9059369166cb59e65b0ce066aa2ad47fb6cb29bd4cdeade",
+      "byteSize": 14049,
+      "number": 8
+    },
+    {
+      "id": "v2-translation-full-09",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-09.json",
+      "sha256": "80f02bb7ab15646a2cd6c383f7996e63271941efe757733dcd84613c97672499",
+      "byteSize": 14581,
+      "number": 9
+    },
+    {
+      "id": "v2-translation-full-10",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-10.json",
+      "sha256": "dbf1e0ff51379594bc6fd6f27c093312da3748547d86e469148911a3d32afd30",
+      "byteSize": 13646,
+      "number": 10
+    },
+    {
+      "id": "v2-translation-full-11",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-11.json",
+      "sha256": "a75784e87e1c0ce4bd5f6076db46f0166bab55d79e24ead2c5134e4352ff1dac",
+      "byteSize": 14241,
+      "number": 11
+    },
+    {
+      "id": "v2-translation-full-12",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-12.json",
+      "sha256": "e6e45239d110a71238700566c3719cff2b145a344f4f99bb1e97c4588f42e008",
+      "byteSize": 14038,
+      "number": 12
+    },
+    {
+      "id": "v2-translation-full-13",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-13.json",
+      "sha256": "413fd812f72fb64f172a6bddccd40879b1feb0dfe48929772b4b0cd7a89a0005",
+      "byteSize": 13751,
+      "number": 13
+    },
+    {
+      "id": "v2-translation-full-14",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-14.json",
+      "sha256": "3dbf159d3c4ea4518c0992454592ce9a464a54c199c4bce88616ecb2f533fa83",
+      "byteSize": 14826,
+      "number": 14
+    },
+    {
+      "id": "v2-translation-full-15",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-15.json",
+      "sha256": "7db90951a12b089088dbaf0c4c892660756a37eee4f89df340385fddf9c1c43b",
+      "byteSize": 14581,
+      "number": 15
+    },
+    {
+      "id": "v2-translation-full-16",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-16.json",
+      "sha256": "a8987f704b5d9b64c3a2df2cbf59011d7627c03ddd93b9edb2e697e859218e53",
+      "byteSize": 14138,
+      "number": 16
+    },
+    {
+      "id": "v2-translation-full-17",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-17.json",
+      "sha256": "71e8a403e9d63128486b0eb528c13110f4049de164ae890149bc8071e5db4cdf",
+      "byteSize": 15886,
+      "number": 17
+    },
+    {
+      "id": "v2-translation-full-18",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-18.json",
+      "sha256": "83a37ce510e87ea02e15922a03a1690a5ce9124eb709c8f93f7cfb43e8fe9fa1",
+      "byteSize": 16225,
+      "number": 18
+    },
+    {
+      "id": "v2-translation-full-19",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-19.json",
+      "sha256": "a7faca221ee483f75805b0b267f75a0227f8dc04cd5f0602cb19bef3d1f92bbc",
+      "byteSize": 14477,
+      "number": 19
+    },
+    {
+      "id": "v2-translation-full-20",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-20.json",
+      "sha256": "31a9e056a1e7783c01957eec049bcbd9a9864f905938a46fe5e1dad7f431e08b",
+      "byteSize": 15914,
+      "number": 20
+    },
+    {
+      "id": "v2-translation-full-21",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-21.json",
+      "sha256": "88e58972b16aaca40e77babcb677df7007441426193a610e7700724ce2de58ba",
+      "byteSize": 15524,
+      "number": 21
+    },
+    {
+      "id": "v2-translation-full-22",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-22.json",
+      "sha256": "f2470105568790ee96cd495e78bdeff0d45ef044dc1c97c69d68cacd15faecca",
+      "byteSize": 16104,
+      "number": 22
+    },
+    {
+      "id": "v2-translation-full-23",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-23.json",
+      "sha256": "106c4cd1f68d881dcbee6305c01956b6cad37bfd0ae08819c43ee2fb81e2a6f4",
+      "byteSize": 16420,
+      "number": 23
+    },
+    {
+      "id": "v2-translation-full-24",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-24.json",
+      "sha256": "9b6415c56ad2e926bd5867e4054768ae09d14a0fe34b77b518dd81c8787496ea",
+      "byteSize": 15573,
+      "number": 24
+    },
+    {
+      "id": "v2-translation-full-25",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-25.json",
+      "sha256": "a6012bb53b727fa5777bd601cf508a6f8ca55470f007107738391d871c6cfbaf",
+      "byteSize": 16964,
+      "number": 25
+    },
+    {
+      "id": "v2-translation-full-26",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-26.json",
+      "sha256": "16014c810e9a074886d6c31ae7f67ead6ff37fdb778339fcd288a1f9e589dd03",
+      "byteSize": 15792,
+      "number": 26
+    },
+    {
+      "id": "v2-translation-full-27",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-27.json",
+      "sha256": "6fadf36bbee4c2985a866d7318ed2a05ceb5c09249ae5ce9812858b3b97dccbd",
+      "byteSize": 17074,
+      "number": 27
+    },
+    {
+      "id": "v2-translation-full-28",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-28.json",
+      "sha256": "61af174510f4e89f2f93bf1dac39d04638daf9fc7dd1afa73dab300dc43925ab",
+      "byteSize": 16847,
+      "number": 28
+    },
+    {
+      "id": "v2-translation-full-29",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-29.json",
+      "sha256": "16f0172aa2f86a77137128809c83509f9d73445e272e2d7688a7b8fa87ec6f79",
+      "byteSize": 16598,
+      "number": 29
+    },
+    {
+      "id": "v2-translation-full-30",
+      "kind": "translationPaper",
+      "path": "papers/translation/paper-30.json",
+      "sha256": "6aeecea1c42159f91993eaac63b603a46e2942c0f64dcdb94d60e921195f338a",
+      "byteSize": 17063,
+      "number": 30
+    }
+  ]
+}

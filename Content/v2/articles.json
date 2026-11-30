@@ -1,0 +1,94 @@
+{
+  "articles": [
+    {
+      "id": "article-society-aging",
+      "title": "고령 사회의 지역 돌봄",
+      "topic": "社会",
+      "source": "原创双语阅读 · 2026-11",
+      "paragraphs": [
+        {
+          "id": "soc-p1",
+          "korean": "한국의 여러 지방 도시는 고령 인구가 빠르게 늘면서 의료와 일상 돌봄을 함께 제공하는 체계를 마련하고 있다.",
+          "chinese": "韩国多座地方城市随着老年人口快速增长，正在建立兼顾医疗与日常照护的体系。"
+        },
+        {
+          "id": "soc-p2",
+          "korean": "전문가들은 시설 확대만으로는 충분하지 않으며 주민과 공공기관의 협력이 중요하다고 강조한다.",
+          "chinese": "专家强调，仅扩建设施并不足够，居民与公共机构之间的协作同样重要。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab-aging",
+          "korean": "고령 인구",
+          "chinese": "老年人口"
+        },
+        {
+          "id": "vocab-care",
+          "korean": "돌봄",
+          "chinese": "照护"
+        }
+      ]
+    },
+    {
+      "id": "article-economy-export",
+      "title": "중소기업의 수출 다변화",
+      "topic": "经济",
+      "source": "原创双语阅读 · 2026-11",
+      "paragraphs": [
+        {
+          "id": "eco-p1",
+          "korean": "환율 변동과 공급망 재편으로 중소기업들은 새로운 해외 시장을 찾고 있다.",
+          "chinese": "受汇率波动和供应链重组影响，中小企业正在寻找新的海外市场。"
+        },
+        {
+          "id": "eco-p2",
+          "korean": "정부는 통번역과 현지 인증을 지원해 기업의 초기 비용을 낮출 계획이다.",
+          "chinese": "政府计划提供口笔译及当地认证支持，以降低企业的前期成本。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab-exchange",
+          "korean": "환율 변동",
+          "chinese": "汇率波动"
+        },
+        {
+          "id": "vocab-certification",
+          "korean": "현지 인증",
+          "chinese": "当地认证"
+        }
+      ]
+    },
+    {
+      "id": "article-tech-climate",
+      "title": "인공지능과 기후 예측",
+      "topic": "科技与环境",
+      "source": "原创双语阅读 · 2026-11",
+      "paragraphs": [
+        {
+          "id": "tech-p1",
+          "korean": "연구진은 인공지능을 활용해 집중호우의 발생 지역과 시간을 더 정밀하게 예측하고 있다.",
+          "chinese": "研究人员正利用人工智能，更精确地预测暴雨发生的地区和时间。"
+        },
+        {
+          "id": "tech-p2",
+          "korean": "다만 학습 자료가 부족한 지역에서는 오차가 커질 수 있어 관측망 확충이 필요하다.",
+          "chinese": "但在训练资料不足的地区，误差可能增大，因此有必要扩充观测网络。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "vocab-heavy-rain",
+          "korean": "집중호우",
+          "chinese": "暴雨"
+        },
+        {
+          "id": "vocab-observation",
+          "korean": "관측망",
+          "chinese": "观测网络"
+        }
+      ]
+    }
+  ]
+}
